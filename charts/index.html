@@ -11,10 +11,335 @@
 <body>
   <main class="wrap">
     
-      <p class="kicker">Sector charts</p>
-      <h1>Sector index</h1>
-      <p class="lede">The charts need the saved holdings files, the GICS list, and cached prices. Run <code>python -m selector.pipeline</code> from the project root, then open this page again.</p>
-      <p><a href="../index.html">Daily board</a></p>
+      
+      
+      <header>
+        <p class="kicker"><a href="../index.html">Daily board</a> · Sector charts</p>
+        <h1>Energy</h1>
+        <p class="lede">The line is the holdings-weighted index of the stocks currently in this GICS sector, built from Yahoo adjusted closes and rebased to 100 at the start of the price history. An early sector has to clear every check on the same session.</p>
+        <p class="note">SPY holdings 27 Nov 2026, prices through 30 Nov 2026, GICS map unofficial-wikipedia-sp500-2026-11-30. Weights are the current file, drifted by price away from 27 Nov 2026. The plots show the last 63 trading sessions.</p>
+      </header>
+
+      <nav class="pills" aria-label="ETF">
+        
+          <a href="index.html" class="">QQQ</a>
+        
+          <a href="spy-energy.html" class="on">SPY</a>
+        
+      </nav>
+
+      <section class="card">
+        <h2>SPY on 30 Nov 2026</h2>
+        <div class="scroll">
+          <table>
+            <thead>
+              <tr>
+                <th>Sector</th>
+                <th>Stage</th>
+                <th class="num">Issuers</th>
+                <th class="num">50-day cross</th>
+                <th class="num">Failed checks</th>
+              </tr>
+            </thead>
+            <tbody>
+              
+                <tr>
+                  <td><a href="spy-energy.html">Energy</a></td>
+                  <td><span class="badge Broken">Broken</span></td>
+                  <td class="num">21</td>
+                  <td class="num">Below 50-day</td>
+                  <td class="num">7</td>
+                </tr>
+              
+                <tr>
+                  <td><a href="spy-materials.html">Materials</a></td>
+                  <td><span class="badge Late">Late</span></td>
+                  <td class="num">24</td>
+                  <td class="num">1 sessions</td>
+                  <td class="num">8</td>
+                </tr>
+              
+                <tr>
+                  <td><a href="spy-industrials.html">Industrials</a></td>
+                  <td><span class="badge Broken">Broken</span></td>
+                  <td class="num">83</td>
+                  <td class="num">Below 50-day</td>
+                  <td class="num">4</td>
+                </tr>
+              
+                <tr>
+                  <td><a href="spy-consumer-discretionary.html">Consumer Discretionary</a></td>
+                  <td><span class="badge Late">Late</span></td>
+                  <td class="num">47</td>
+                  <td class="num">4 sessions</td>
+                  <td class="num">5</td>
+                </tr>
+              
+                <tr>
+                  <td><a href="spy-consumer-staples.html">Consumer Staples</a></td>
+                  <td><span class="badge Late">Late</span></td>
+                  <td class="num">31</td>
+                  <td class="num">36 sessions</td>
+                  <td class="num">6</td>
+                </tr>
+              
+                <tr>
+                  <td><a href="spy-health-care.html">Health Care</a></td>
+                  <td><span class="badge Late">Late</span></td>
+                  <td class="num">59</td>
+                  <td class="num">35 sessions</td>
+                  <td class="num">8</td>
+                </tr>
+              
+                <tr>
+                  <td><a href="spy-financials.html">Financials</a></td>
+                  <td><span class="badge Late">Late</span></td>
+                  <td class="num">76</td>
+                  <td class="num">3 sessions</td>
+                  <td class="num">8</td>
+                </tr>
+              
+                <tr>
+                  <td><a href="spy-information-technology.html">Information Technology</a></td>
+                  <td><span class="badge Broken">Broken</span></td>
+                  <td class="num">76</td>
+                  <td class="num">Below 50-day</td>
+                  <td class="num">8</td>
+                </tr>
+              
+                <tr>
+                  <td><a href="spy-communication-services.html">Communication Services</a></td>
+                  <td><span class="badge Broken">Broken</span></td>
+                  <td class="num">19</td>
+                  <td class="num">Below 50-day</td>
+                  <td class="num">4</td>
+                </tr>
+              
+                <tr>
+                  <td><a href="spy-utilities.html">Utilities</a></td>
+                  <td><span class="badge Late">Late</span></td>
+                  <td class="num">31</td>
+                  <td class="num">28 sessions</td>
+                  <td class="num">5</td>
+                </tr>
+              
+                <tr>
+                  <td><a href="spy-real-estate.html">Real Estate</a></td>
+                  <td><span class="badge Late">Late</span></td>
+                  <td class="num">30</td>
+                  <td class="num">4 sessions</td>
+                  <td class="num">7</td>
+                </tr>
+              
+            </tbody>
+          </table>
+        </div>
+      </section>
+
+      <nav class="pills" aria-label="Sector">
+        
+          <a href="spy-energy.html" class="on">Energy</a>
+        
+          <a href="spy-materials.html" class="">Materials</a>
+        
+          <a href="spy-industrials.html" class="">Industrials</a>
+        
+          <a href="spy-consumer-discretionary.html" class="">Consumer Discretionary</a>
+        
+          <a href="spy-consumer-staples.html" class="">Consumer Staples</a>
+        
+          <a href="spy-health-care.html" class="">Health Care</a>
+        
+          <a href="spy-financials.html" class="">Financials</a>
+        
+          <a href="spy-information-technology.html" class="">Information Technology</a>
+        
+          <a href="spy-communication-services.html" class="">Communication Services</a>
+        
+          <a href="spy-utilities.html" class="">Utilities</a>
+        
+          <a href="spy-real-estate.html" class="">Real Estate</a>
+        
+      </nav>
+
+      <section class="card">
+        <h2>Energy in SPY</h2>
+        <p class="note">21 issuers, 3.5% of SPY. Stage Broken for 10 sessions.</p>
+        <dl class="facts">
+          <div><dt>Stage</dt><dd><span class="badge Broken">Broken</span></dd></div>
+          <div><dt>50-day cross</dt><dd>Below the average</dd></div>
+          <div><dt>Failed checks</dt><dd>7 of 16</dd></div>
+          <div><dt>Parent weight</dt><dd>3.5%</dd></div>
+        </dl>
+      </section>
+
+      <div class="charts">
+        
+          <figure class="card plot wide">
+            <h2>Index level versus the 50-day and 200-day averages</h2>
+            <svg viewBox="0 0 760 280" role="img" font-family="IBM Plex Sans, Segoe UI, sans-serif"><title>Energy index, 50-day average, and 200-day average</title><line x1="58" y1="244.0" x2="744" y2="244.0" stroke="#e4dccb" stroke-width="1"/><text x="50" y="248.0" text-anchor="end" fill="#5c564c" font-size="11">137</text><line x1="58" y1="168.7" x2="744" y2="168.7" stroke="#e4dccb" stroke-width="1"/><text x="50" y="172.7" text-anchor="end" fill="#5c564c" font-size="11">154</text><line x1="58" y1="93.3" x2="744" y2="93.3" stroke="#e4dccb" stroke-width="1"/><text x="50" y="97.3" text-anchor="end" fill="#5c564c" font-size="11">171</text><line x1="58" y1="18.0" x2="744" y2="18.0" stroke="#e4dccb" stroke-width="1"/><text x="50" y="22.0" text-anchor="end" fill="#5c564c" font-size="11">187</text><polyline fill="none" stroke="#14532d" stroke-width="2" points="58.0,103.5 69.1,100.8 80.1,106.3 91.2,113.7 102.3,106.1 113.3,97.9 124.4,101.1 135.5,98.3 146.5,104.8 157.6,87.5 168.6,110.7 179.7,106.6 190.8,108.0 201.8,127.5 212.9,134.9 224.0,127.3 235.0,124.2 246.1,130.6 257.2,129.1 268.2,135.6 279.3,135.7 290.4,121.7 301.4,120.2 312.5,113.5 323.5,110.2 334.6,113.7 345.7,91.8 356.7,93.2 367.8,81.7 378.9,68.1 389.9,61.7 401.0,74.2 412.1,54.5 423.1,59.7 434.2,58.3 445.3,56.1 456.3,62.1 467.4,41.9 478.5,37.8 489.5,56.0 500.6,52.7 511.6,49.3 522.7,33.6 533.8,66.2 544.8,73.0 555.9,110.7 567.0,131.9 578.0,132.4 589.1,129.4 600.2,126.9 611.2,113.4 622.3,102.1 633.4,94.7 644.4,109.1 655.5,112.9 666.5,138.1 677.6,143.1 688.7,145.7 699.7,155.2 710.8,148.8 721.9,144.1 732.9,134.8 744.0,127.9"/><polyline fill="none" stroke="#92400e" stroke-width="2" points="58.0,176.8 69.1,174.3 80.1,171.6 91.2,169.3 102.3,166.7 113.3,163.9 124.4,161.1 135.5,158.1 146.5,155.4 157.6,152.3 168.6,150.0 179.7,147.9 190.8,145.5 201.8,143.7 212.9,142.4 224.0,141.0 235.0,139.4 246.1,138.1 257.2,136.9 268.2,135.9 279.3,135.1 290.4,134.1 301.4,133.3 312.5,132.3 323.5,130.9 334.6,129.5 345.7,127.8 356.7,126.3 367.8,124.7 378.9,122.6 389.9,120.3 401.0,118.0 412.1,115.5 423.1,113.0 434.2,111.0 445.3,109.2 456.3,107.5 467.4,105.4 478.5,103.4 489.5,101.9 500.6,100.7 511.6,99.3 522.7,97.7 533.8,96.7 544.8,95.8 555.9,95.3 567.0,95.3 578.0,95.2 589.1,95.2 600.2,95.4 611.2,95.6 622.3,95.7 633.4,95.4 644.4,95.4 655.5,95.5 666.5,96.3 677.6,97.1 688.7,98.1 699.7,99.1 710.8,100.3 721.9,101.0 732.9,101.5 744.0,101.9"/><polyline fill="none" stroke="#5c564c" stroke-width="2" points="58.0,228.4 69.1,227.2 80.1,226.0 91.2,224.9 102.3,223.7 113.3,222.5 124.4,221.2 135.5,219.9 146.5,218.7 157.6,217.3 168.6,216.1 179.7,214.9 190.8,213.8 201.8,212.7 212.9,211.7 224.0,210.6 235.0,209.5 246.1,208.5 257.2,207.4 268.2,206.4 279.3,205.4 290.4,204.3 301.4,203.2 312.5,202.0 323.5,200.8 334.6,199.6 345.7,198.2 356.7,197.0 367.8,195.6 378.9,194.2 389.9,192.8 401.0,191.4 412.1,190.0 423.1,188.6 434.2,187.2 445.3,185.9 456.3,184.5 467.4,183.0 478.5,181.6 489.5,180.2 500.6,178.9 511.6,177.5 522.7,176.2 533.8,175.0 544.8,173.8 555.9,172.8 567.0,172.0 578.0,171.1 589.1,170.3 600.2,169.5 611.2,168.7 622.3,167.8 633.4,166.9 644.4,166.1 655.5,165.2 666.5,164.6 677.6,164.1 688.7,163.5 699.7,163.1 710.8,162.6 721.9,162.2 732.9,161.7 744.0,161.2"/><text x="58.0" y="268" text-anchor="start" fill="#5c564c" font-size="11">09-01</text><text x="401.0" y="268" text-anchor="middle" fill="#5c564c" font-size="11">10-15</text><text x="744.0" y="268" text-anchor="end" fill="#5c564c" font-size="11">11-30</text><text x="58" y="278" fill="#5c564c" font-size="11">Index points</text></svg>
+            <figcaption>
+              <p class="legend">
+                
+                  <span><i style="background: #14532d"></i>Sector index</span>
+                
+                  <span><i style="background: #92400e"></i>50-day average</span>
+                
+                  <span><i style="background: #5c564c"></i>200-day average</span>
+                
+              </p>
+              <p class="note">Y-axis: index points, rebased to 100 at the first session of the full history. X-axis: trading session in 2026, 09-01 to 11-30. An early reading needs the index above the 50-day, that cross 3 to 15 sessions old, and the index still under the 200-day or above it for at most 20 sessions.</p>
+            </figcaption>
+          </figure>
+        
+          <figure class="card plot ">
+            <h2>Breadth, share of issuers above their 50-day</h2>
+            <svg viewBox="0 0 760 280" role="img" font-family="IBM Plex Sans, Segoe UI, sans-serif"><title>Energy breadth</title><line x1="58" y1="244.0" x2="744" y2="244.0" stroke="#e4dccb" stroke-width="1"/><text x="50" y="248.0" text-anchor="end" fill="#5c564c" font-size="11">0</text><line x1="58" y1="168.7" x2="744" y2="168.7" stroke="#e4dccb" stroke-width="1"/><text x="50" y="172.7" text-anchor="end" fill="#5c564c" font-size="11">33.3</text><line x1="58" y1="93.3" x2="744" y2="93.3" stroke="#e4dccb" stroke-width="1"/><text x="50" y="97.3" text-anchor="end" fill="#5c564c" font-size="11">66.7</text><line x1="58" y1="18.0" x2="744" y2="18.0" stroke="#e4dccb" stroke-width="1"/><text x="50" y="22.0" text-anchor="end" fill="#5c564c" font-size="11">100</text><line x1="58" y1="153.6" x2="744" y2="153.6" stroke="#9f1239" stroke-width="1" stroke-dasharray="4 4"/><text x="740" y="149.6" text-anchor="end" fill="#9f1239" font-size="11">40% floor</text><line x1="58" y1="85.8" x2="744" y2="85.8" stroke="#9f1239" stroke-width="1" stroke-dasharray="4 4"/><text x="740" y="81.8" text-anchor="end" fill="#9f1239" font-size="11">70% cap</text><polyline fill="none" stroke="#14532d" stroke-width="2" points="58.0,28.8 69.1,28.8 80.1,39.5 91.2,39.5 102.3,28.8 113.3,39.5 124.4,61.0 135.5,50.3 146.5,61.0 157.6,61.0 168.6,93.3 179.7,104.1 190.8,104.1 201.8,136.4 212.9,157.9 224.0,147.1 235.0,147.1 246.1,157.9 257.2,168.7 268.2,168.7 279.3,179.4 290.4,168.7 301.4,157.9 312.5,136.4 323.5,114.9 334.6,136.4 345.7,93.3 356.7,82.6 367.8,82.6 378.9,61.0 389.9,93.3 401.0,125.6 412.1,71.8 423.1,82.6 434.2,71.8 445.3,61.0 456.3,82.6 467.4,50.3 478.5,50.3 489.5,39.5 500.6,61.0 511.6,61.0 522.7,50.3 533.8,93.3 544.8,104.1 555.9,211.7 567.0,244.0 578.0,244.0 589.1,244.0 600.2,233.2 611.2,190.2 622.3,168.7 633.4,136.4 644.4,190.2 655.5,190.2 666.5,233.2 677.6,244.0 688.7,244.0 699.7,244.0 710.8,244.0 721.9,244.0 732.9,222.5 744.0,190.2"/><polyline fill="none" stroke="#5c564c" stroke-width="2" points="58.0,71.8 69.1,39.5 80.1,61.0 91.2,39.5 102.3,28.8 113.3,28.8 124.4,39.5 135.5,50.3 146.5,50.3 157.6,50.3 168.6,61.0 179.7,28.8 190.8,39.5 201.8,39.5 212.9,28.8 224.0,28.8 235.0,28.8 246.1,39.5 257.2,39.5 268.2,28.8 279.3,39.5 290.4,61.0 301.4,50.3 312.5,61.0 323.5,61.0 334.6,93.3 345.7,104.1 356.7,104.1 367.8,136.4 378.9,157.9 389.9,147.1 401.0,147.1 412.1,157.9 423.1,168.7 434.2,168.7 445.3,179.4 456.3,168.7 467.4,157.9 478.5,136.4 489.5,114.9 500.6,136.4 511.6,93.3 522.7,82.6 533.8,82.6 544.8,61.0 555.9,93.3 567.0,125.6 578.0,71.8 589.1,82.6 600.2,71.8 611.2,61.0 622.3,82.6 633.4,50.3 644.4,50.3 655.5,39.5 666.5,61.0 677.6,61.0 688.7,50.3 699.7,93.3 710.8,104.1 721.9,211.7 732.9,244.0 744.0,244.0"/><text x="58.0" y="268" text-anchor="start" fill="#5c564c" font-size="11">09-01</text><text x="401.0" y="268" text-anchor="middle" fill="#5c564c" font-size="11">10-15</text><text x="744.0" y="268" text-anchor="end" fill="#5c564c" font-size="11">11-30</text><text x="58" y="278" fill="#5c564c" font-size="11">Percent of issuers</text></svg>
+            <figcaption>
+              <p class="legend">
+                
+                  <span><i style="background: #14532d"></i>Breadth</span>
+                
+                  <span><i style="background: #5c564c"></i>Breadth 15 sessions earlier</span>
+                
+              </p>
+              <p class="note">Y-axis: percent of issuers with a price above their own 50-day average. Early breadth sits between 40% and 70% and is at least 15 points above the lagged line.</p>
+            </figcaption>
+          </figure>
+        
+          <figure class="card plot ">
+            <h2>Drawdown from the 252-session high</h2>
+            <svg viewBox="0 0 760 280" role="img" font-family="IBM Plex Sans, Segoe UI, sans-serif"><title>Energy drawdown</title><line x1="58" y1="244.0" x2="744" y2="244.0" stroke="#e4dccb" stroke-width="1"/><text x="50" y="248.0" text-anchor="end" fill="#5c564c" font-size="11">0</text><line x1="58" y1="168.7" x2="744" y2="168.7" stroke="#e4dccb" stroke-width="1"/><text x="50" y="172.7" text-anchor="end" fill="#5c564c" font-size="11">16.7</text><line x1="58" y1="93.3" x2="744" y2="93.3" stroke="#e4dccb" stroke-width="1"/><text x="50" y="97.3" text-anchor="end" fill="#5c564c" font-size="11">33.3</text><line x1="58" y1="18.0" x2="744" y2="18.0" stroke="#e4dccb" stroke-width="1"/><text x="50" y="22.0" text-anchor="end" fill="#5c564c" font-size="11">50</text><line x1="58" y1="207.8" x2="744" y2="207.8" stroke="#9f1239" stroke-width="1" stroke-dasharray="4 4"/><text x="740" y="203.8" text-anchor="end" fill="#9f1239" font-size="11">8% floor</text><line x1="58" y1="18.0" x2="744" y2="18.0" stroke="#9f1239" stroke-width="1" stroke-dasharray="4 4"/><text x="740" y="14.0" text-anchor="end" fill="#9f1239" font-size="11">50% cap</text><polyline fill="none" stroke="#14532d" stroke-width="2" points="58.0,244.0 69.1,244.0 80.1,240.8 91.2,236.4 102.3,240.8 113.3,244.0 124.4,242.1 135.5,243.8 146.5,239.9 157.6,244.0 168.6,230.6 179.7,232.9 190.8,232.1 201.8,220.8 212.9,216.5 224.0,220.9 235.0,222.7 246.1,219.0 257.2,219.9 268.2,216.1 279.3,216.0 290.4,224.1 301.4,225.0 312.5,228.9 323.5,230.8 334.6,228.8 345.7,241.5 356.7,240.7 367.8,244.0 378.9,244.0 389.9,244.0 401.0,237.0 412.1,244.0 423.1,241.1 434.2,241.9 445.3,243.1 456.3,239.8 467.4,244.0 478.5,244.0 489.5,234.0 500.6,235.9 511.6,237.7 522.7,244.0 533.8,226.3 544.8,222.6 555.9,202.1 567.0,190.6 578.0,190.3 589.1,191.9 600.2,193.3 611.2,200.6 622.3,206.8 633.4,210.8 644.4,203.0 655.5,200.9 666.5,187.2 677.6,184.5 688.7,183.1 699.7,177.9 710.8,181.4 721.9,183.9 732.9,189.0 744.0,192.7"/><text x="58.0" y="268" text-anchor="start" fill="#5c564c" font-size="11">09-01</text><text x="401.0" y="268" text-anchor="middle" fill="#5c564c" font-size="11">10-15</text><text x="744.0" y="268" text-anchor="end" fill="#5c564c" font-size="11">11-30</text><text x="58" y="278" fill="#5c564c" font-size="11">Percent below the high</text></svg>
+            <figcaption>
+              <p class="legend">
+                
+                  <span><i style="background: #14532d"></i>Drawdown</span>
+                
+              </p>
+              <p class="note">Y-axis: percent below the high of the last 252 sessions of this sector index. The early band is between 8% and 50%.</p>
+            </figcaption>
+          </figure>
+        
+          <figure class="card plot ">
+            <h2>63-session return versus SPY</h2>
+            <svg viewBox="0 0 760 280" role="img" font-family="IBM Plex Sans, Segoe UI, sans-serif"><title>Energy 63-session return versus SPY</title><line x1="58" y1="244.0" x2="744" y2="244.0" stroke="#e4dccb" stroke-width="1"/><text x="50" y="248.0" text-anchor="end" fill="#5c564c" font-size="11">-1.6</text><line x1="58" y1="168.7" x2="744" y2="168.7" stroke="#e4dccb" stroke-width="1"/><text x="50" y="172.7" text-anchor="end" fill="#5c564c" font-size="11">6.1</text><line x1="58" y1="93.3" x2="744" y2="93.3" stroke="#e4dccb" stroke-width="1"/><text x="50" y="97.3" text-anchor="end" fill="#5c564c" font-size="11">13.9</text><line x1="58" y1="18.0" x2="744" y2="18.0" stroke="#e4dccb" stroke-width="1"/><text x="50" y="22.0" text-anchor="end" fill="#5c564c" font-size="11">21.6</text><line x1="58" y1="228.4" x2="744" y2="228.4" stroke="#9f1239" stroke-width="1" stroke-dasharray="4 4"/><text x="740" y="224.4" text-anchor="end" fill="#9f1239" font-size="11">Even with the ETF</text><polyline fill="none" stroke="#14532d" stroke-width="2" points="58.0,108.6 69.1,131.3 80.1,145.9 91.2,159.7 102.3,153.2 113.3,121.9 124.4,152.6 135.5,117.0 146.5,125.1 157.6,36.5 168.6,69.9 179.7,74.1 190.8,46.8 201.8,109.6 212.9,143.4 224.0,105.0 235.0,108.9 246.1,127.1 257.2,93.2 268.2,86.4 279.3,79.4 290.4,70.6 301.4,63.7 312.5,99.4 323.5,119.5 334.6,95.8 345.7,61.0 356.7,112.6 367.8,95.8 378.9,62.8 389.9,59.6 401.0,104.0 412.1,72.6 423.1,88.9 434.2,105.0 445.3,126.1 456.3,124.2 467.4,67.2 478.5,49.5 489.5,119.7 500.6,107.4 511.6,100.8 522.7,33.6 533.8,51.9 544.8,43.2 555.9,131.9 567.0,101.3 578.0,151.7 589.1,183.0 600.2,175.8 611.2,162.7 622.3,159.7 633.4,162.3 644.4,187.1 655.5,179.2 666.5,220.5 677.6,202.8 688.7,168.3 699.7,203.3 710.8,192.6 721.9,174.3 732.9,184.5 744.0,204.1"/><text x="58.0" y="268" text-anchor="start" fill="#5c564c" font-size="11">09-01</text><text x="401.0" y="268" text-anchor="middle" fill="#5c564c" font-size="11">10-15</text><text x="744.0" y="268" text-anchor="end" fill="#5c564c" font-size="11">11-30</text><text x="58" y="278" fill="#5c564c" font-size="11">Percentage points</text></svg>
+            <figcaption>
+              <p class="legend">
+                
+                  <span><i style="background: #14532d"></i>Sector minus SPY</span>
+                
+              </p>
+              <p class="note">Y-axis: percentage points, sector 63-session return minus the SPY 63-session return. An early turn crosses from zero or below to above zero inside the last 15 sessions.</p>
+            </figcaption>
+          </figure>
+        
+          <figure class="card plot ">
+            <h2>Equal-weight 15-session return</h2>
+            <svg viewBox="0 0 760 280" role="img" font-family="IBM Plex Sans, Segoe UI, sans-serif"><title>Energy equal-weight 15-session return</title><line x1="58" y1="244.0" x2="744" y2="244.0" stroke="#e4dccb" stroke-width="1"/><text x="50" y="248.0" text-anchor="end" fill="#5c564c" font-size="11">-16.2</text><line x1="58" y1="168.7" x2="744" y2="168.7" stroke="#e4dccb" stroke-width="1"/><text x="50" y="172.7" text-anchor="end" fill="#5c564c" font-size="11">-6.5</text><line x1="58" y1="93.3" x2="744" y2="93.3" stroke="#e4dccb" stroke-width="1"/><text x="50" y="97.3" text-anchor="end" fill="#5c564c" font-size="11">3.1</text><line x1="58" y1="18.0" x2="744" y2="18.0" stroke="#e4dccb" stroke-width="1"/><text x="50" y="22.0" text-anchor="end" fill="#5c564c" font-size="11">12.8</text><line x1="58" y1="117.8" x2="744" y2="117.8" stroke="#9f1239" stroke-width="1" stroke-dasharray="4 4"/><text x="740" y="113.8" text-anchor="end" fill="#9f1239" font-size="11">Flat</text><polyline fill="none" stroke="#14532d" stroke-width="2" points="58.0,70.9 69.1,64.6 80.1,69.6 91.2,90.6 102.3,87.6 113.3,97.1 124.4,104.0 135.5,105.5 146.5,112.0 157.6,90.0 168.6,103.5 179.7,106.4 190.8,109.6 201.8,126.1 212.9,151.5 224.0,154.7 235.0,154.7 246.1,158.1 257.2,155.9 268.2,173.3 279.3,179.3 290.4,155.2 301.4,152.9 312.5,135.3 323.5,144.2 334.6,124.3 345.7,108.4 356.7,108.9 367.8,86.1 378.9,57.3 389.9,65.2 401.0,82.0 412.1,50.9 423.1,51.9 434.2,40.1 445.3,33.6 456.3,64.8 467.4,45.9 478.5,54.2 489.5,70.2 500.6,65.4 511.6,86.5 522.7,71.7 533.8,114.6 544.8,133.8 555.9,169.7 567.0,183.4 578.0,204.1 589.1,191.7 600.2,187.6 611.2,174.2 622.3,157.3 633.4,168.6 644.4,188.1 655.5,185.3 666.5,200.8 677.6,208.0 688.7,228.4 699.7,207.6 710.8,196.7 721.9,147.1 732.9,111.3 744.0,100.9"/><text x="58.0" y="268" text-anchor="start" fill="#5c564c" font-size="11">09-01</text><text x="401.0" y="268" text-anchor="middle" fill="#5c564c" font-size="11">10-15</text><text x="744.0" y="268" text-anchor="end" fill="#5c564c" font-size="11">11-30</text><text x="58" y="278" fill="#5c564c" font-size="11">Percent</text></svg>
+            <figcaption>
+              <p class="legend">
+                
+                  <span><i style="background: #14532d"></i>Equal-weight 15-session return</span>
+                
+              </p>
+              <p class="note">Y-axis: percent. Average 15-session return of the issuers in the sector, each name weighted equally. An early sector needs this above zero.</p>
+            </figcaption>
+          </figure>
+        
+      </div>
+
+      <section class="card">
+        <h2>Early-turn checklist</h2>
+        <p class="note">Every row has to pass on 30 Nov 2026. One failed check keeps the sector out of Early.</p>
+        <table>
+          <thead>
+            <tr><th>Check</th><th>Latest session</th></tr>
+          </thead>
+          <tbody>
+            
+              <tr>
+                <td>At least five issuers</td>
+                <td>Pass</td>
+              </tr>
+            
+              <tr>
+                <td>Close above the 50-day average</td>
+                <td>Fail</td>
+              </tr>
+            
+              <tr>
+                <td>50-day cross is 3 to 15 sessions old</td>
+                <td>Fail</td>
+              </tr>
+            
+              <tr>
+                <td>50-day average is rising versus 10 sessions ago</td>
+                <td>Fail</td>
+              </tr>
+            
+              <tr>
+                <td>200-day average is available</td>
+                <td>Pass</td>
+              </tr>
+            
+              <tr>
+                <td>Still under the 200-day, or above it for at most 20 sessions</td>
+                <td>Fail</td>
+              </tr>
+            
+              <tr>
+                <td>Drawdown from the 252-session high is 8% to 50%</td>
+                <td>Pass</td>
+              </tr>
+            
+              <tr>
+                <td>Close is at least 5% above the 252-session low</td>
+                <td>Pass</td>
+              </tr>
+            
+              <tr>
+                <td>63-session return versus the ETF turned positive within 15 sessions</td>
+                <td>Fail</td>
+              </tr>
+            
+              <tr>
+                <td>Own 63-session return is higher than 15 sessions ago</td>
+                <td>Fail</td>
+              </tr>
+            
+              <tr>
+                <td>Breadth is between 40% and 70%</td>
+                <td>Fail</td>
+              </tr>
+            
+              <tr>
+                <td>Breadth rose at least 15 points over 15 sessions</td>
+                <td>Pass</td>
+              </tr>
+            
+              <tr>
+                <td>Equal-weight 15-session return is positive</td>
+                <td>Pass</td>
+              </tr>
+            
+              <tr>
+                <td>At least three issuers are up over 15 sessions</td>
+                <td>Pass</td>
+              </tr>
+            
+              <tr>
+                <td>Largest issuer is under 60% of the 15-session return</td>
+                <td>Pass</td>
+              </tr>
+            
+              <tr>
+                <td>Membership turnover is at most a quarter of issuers</td>
+                <td>Pass</td>
+              </tr>
+            
+          </tbody>
+        </table>
+      </section>
     
   </main>
 </body>
